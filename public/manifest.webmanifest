@@ -1,0 +1,24 @@
+{
+  "name": "Vultyr: Deadband",
+  "short_name": "Deadband",
+  "description": "A wasteland survival tower-control prototype.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11120f",
+  "theme_color": "#a8491f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icons/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

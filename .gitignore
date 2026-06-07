@@ -1,0 +1,7 @@
+node_modules
+dist
+.tools
+qa-mobile-*.png
+*.local
+.DS_Store
+*.tsbuildinfo
