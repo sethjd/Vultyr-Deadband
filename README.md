@@ -33,3 +33,14 @@ repository subpath.
 - Assemble available troops and simulate raids for resources and XP.
 
 The app includes a web manifest, installable icons, and a small production service worker.
+
+## Publish with GitHub Pages
+
+1. Upload the complete `.github/workflows/deploy-pages.yml` file to the repository.
+2. In GitHub, open **Settings**, then **Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. Open the **Actions** tab and select **Deploy Vultyr to GitHub Pages**.
+5. Click **Run workflow** if it has not already started after the upload.
+
+When the workflow finishes, GitHub shows the public game URL in the deployment summary. Future
+changes pushed to the `main` branch deploy automatically.
